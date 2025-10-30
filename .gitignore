@@ -1,0 +1,12 @@
+@"
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.vscode/
+*.vs/
+appsettings.Development.json
+appsettings.Local.json
+secrets.json
+"@ | Out-File -Encoding utf8 .gitignore
